@@ -1,0 +1,41 @@
+.bio {
+  font-size: 0.85rem;
+  line-height: 1.75;
+  color: var(--text-dim);
+  max-width: 680px;
+  white-space: pre-wrap;
+  margin-bottom: 0.5rem;
+}
+
+.lyrics {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.78rem;
+  line-height: 2;
+  color: var(--text-dim);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem 2rem;
+  max-width: 640px;
+  white-space: pre-wrap;
+}
+
+.empty {
+  color: var(--text-dimmer);
+  font-family: 'DM Mono', monospace;
+  font-size: 0.72rem;
+  padding-top: 0.5rem;
+}
+
+.explicit {
+  background: var(--accent2);
+  color: #fff;
+  font-size: 0.5rem;
+  font-weight: 700;
+  padding: 0.1rem 0.35rem;
+  border-radius: 3px;
+  margin-left: 0.4rem;
+  letter-spacing: 0.08em;
+  vertical-align: middle;
+  font-family: 'DM Mono', monospace;
+}

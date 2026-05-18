@@ -1,0 +1,33 @@
+.nav {
+  padding: 0 2rem;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  background: var(--surface);
+  flex-shrink: 0;
+}
+
+.tab {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 0.9rem 1.4rem;
+  cursor: pointer;
+  color: var(--text-dim);
+  border: none;
+  border-bottom: 2px solid transparent;
+  background: none;
+  transition: color 0.18s, border-color 0.18s, background 0.18s;
+  user-select: none;
+}
+
+.tab:hover {
+  color: var(--text);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.tab.active {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+  background: var(--accent-glow);
+}

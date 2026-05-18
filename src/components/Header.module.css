@@ -1,0 +1,30 @@
+.header {
+  padding: 1.4rem 2rem 1.2rem;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+  background: rgba(8, 8, 8, 0.95);
+  backdrop-filter: blur(12px);
+  flex-shrink: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 2.2rem;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+  line-height: 1;
+  user-select: none;
+}
+
+.logo span {
+  color: var(--text-dimmer);
+}
+
+.apiBase {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.65rem;
+  color: var(--muted2);
+}

@@ -1,0 +1,45 @@
+:root {
+  --bg: #080808;
+  --surface: #0f0f0f;
+  --surface2: #161616;
+  --surface3: #1e1e1e;
+  --border: #222222;
+  --border2: #2e2e2e;
+  --accent: #b8f53e;
+  --accent-dim: rgba(184, 245, 62, 0.12);
+  --accent-glow: rgba(184, 245, 62, 0.06);
+  --accent2: #ff3d6b;
+  --accent2-dim: rgba(255, 61, 107, 0.12);
+  --muted: #404040;
+  --muted2: #505050;
+  --text: #efefef;
+  --text-dim: #808080;
+  --text-dimmer: #505050;
+  --radius: 6px;
+  --radius-lg: 10px;
+}
+
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'DM Sans', sans-serif;
+  min-height: 100vh;
+  overflow: hidden;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border2); border-radius: 2px; }
