@@ -1,5 +1,4 @@
-const PORT = 64811; // !!!
-const HOST = `http://localhost:${PORT}`;
+const HOST = (import.meta.env.VITE_DJANGO_ORIGIN || 'http://localhost:64811').replace(/\/$/, '');
 export const API_BASE = `${HOST}/api/v1`;
 export const MEDIA_HOST = HOST;
 
